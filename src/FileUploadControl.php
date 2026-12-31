@@ -272,7 +272,7 @@ class FileUploadControl extends \Nette\Forms\Controls\UploadControl
 	{
 		$this->container = $container;
 		/** @noinspection PhpParamsInspection */
-		$this->cache = new \Nette\Caching\Cache($this->container->getByType(\Nette\Caching\IStorage::class));
+		$this->cache = new \Nette\Caching\Cache($this->container->getByType(\Nette\Caching\Storage::class));
 		/** @noinspection PhpParamsInspection */
 		$this->controller->setRequest($container->getByType(\Nette\Http\Request::class));
 	}
